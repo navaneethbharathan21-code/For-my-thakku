@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>For Thakku ❤️</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #fff5f7;
+      color: #4a3035;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px 20px;
+    }
+
+    .card {
+      max-width: 600px;
+      width: 100%;
+      background: white;
+      padding: 40px 25px;
+      border-radius: 25px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      font-size: 42px;
+      color: #e75470;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      color: #e75470;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .heart {
+      font-size: 65px;
+      animation: beat 1.2s infinite;
+      margin-bottom: 15px;
+    }
+
+    button {
+      margin-top: 30px;
+      border: none;
+      background: #e75470;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: #d94360;
+    }
+
+    .reason {
+      background: #fff0f3;
+      margin: 12px 0;
+      padding: 15px;
+      border-radius: 15px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .final-message {
+      margin-top: 25px;
+      font-size: 20px;
+      color: #e75470;
+      font-weight: bold;
+    }
+
+    .small {
+      margin-top: 20px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+
+    @keyframes beat {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.15);
+      }
+    }
+
+    /* Floating hearts */
+    .floating-heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 20px;
+      animation: float 6s linear infinite;
+      opacity: 0.6;
+      pointer-events: none;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0);
+        opacity: 0;
+      }
+
+      20% {
+        opacity: 0.7;
+      }
+
+      100% {
+        transform: translateY(-110vh);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- FIRST PAGE -->
+  <section>
+    <div class="card">
+
+      <div class="heart">❤️</div>
+
+      <h1>Hey Thakku...</h1>
+
+      <p>
+        Oru cheriya surprise ninak vendi endakkiyatha.
+        🥹❤️
+      </p>
+
+      <p style="margin-top:15px;">
+        Nee ready aanenkil<br>
+        <b>click cheyy...</b> 👀
+      </p>
+
+      <button onclick="nextPage()">
+        Open My Heart ❤️
+      </button>
+
+    </div>
+  </section>
+
+
+  <!-- SECOND PAGE -->
+  <section id="message" class="hidden">
+    <div class="card">
+
+      <h2>For My Favourite Person ❤️</h2>
+
+      <p>
+        34 days mathrame aayittullu...
+        pakshe ee 34 days kond thanne
+        nee enikku ethra special ahn enn njn manassilakki.
+        🥹
+      </p>
+
+      <br>
+
+      <p>
+        Ninte chiriyum, ninte samsaaravum,
+        enne care cheyyunna reethiyum...
+        ithokke enikku valare ishtamaanu. 🫶
+      </p>
+
+      <button onclick="showReasons()">
+        Why You're Special 💗
+      </button>
+
+    </div>
+  </section>
+
+
+  <!-- REASONS -->
+  <section id="reasons" class="hidden">
+    <div class="card">
+
+      <h2>Why You're Special ❤️</h2>
+
+      <div class="reason">
+        🌸 Ninte eyes enikku orupadu ishtamaanu.
+      </div>
+
+      <div class="reason">
+        🫶 Nee enne care cheyyunna reethi.
+      </div>
+
+      <div class="reason">
+        🥹 Ninte koode samsarikkumbol kittunna happiness.
+      </div>
+
+      <div class="reason">
+        💗 Nee nee aayirikkunnath thanne enikku special aanu.
+      </div>
+
+      <button onclick="showFinal()">
+        One Last Thing... 💌
+      </button>
+
+    </div>
+  </section>
+
+
+  <!-- FINAL PAGE -->
+  <section id="final" class="hidden">
+    <div class="card">
+
+      <div class="heart">💗</div>
+
+      <h2>Thakku...</h2>
+
+      <p>
+        Njan ninne ethra ishtappedunnu enn
+        words-il parayaan chilappol pattilla.
+      </p>
+
+      <br>
+
+      <p>
+        But one thing is sure...
+      </p>
+
+      <p class="final-message">
+        Nee enikku valare valare special aanu. ❤️
+      </p>
+
+      <br>
+
+      <p>
+        Happy 34 Days, Thakku! 🥹❤️
+      </p>
+
+      <p style="margin-top:20px;">
+        I love you. ❤️
+      </p>
+
+      <p class="small">
+        — From someone who is lucky to have you 🫶
+      </p>
+
+    </div>
+  </section>
+
+
+  <script>
+
+    function nextPage() {
+      document.getElementById("message").classList.remove("hidden");
+
+      document.getElementById("message")
+        .scrollIntoView({ behavior: "smooth" });
+    }
+
+    function showReasons() {
+      document.getElementById("reasons").classList.remove("hidden");
+
+      document.getElementById("reasons")
+        .scrollIntoView({ behavior: "smooth" });
+    }
+
+    function showFinal() {
+      document.getElementById("final").classList.remove("hidden");
+
+      document.getElementById("final")
+        .scrollIntoView({ behavior: "smooth" });
+    }
+
+
+    // Floating hearts
+    setInterval(() => {
+
+      const heart = document.createElement("div");
+
+      heart.className = "floating-heart";
+      heart.innerHTML = Math.random() > 0.5 ? "❤️" : "💗";
+
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration =
+        (4 + Math.random() * 4) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 8000);
+
+    }, 700);
+
+  </script>
+
+</body>
+</html>
